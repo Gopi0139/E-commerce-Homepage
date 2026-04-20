@@ -1,0 +1,196 @@
+/* Google Font */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f8f9fc;
+    color: #222;
+}
+
+/* Navbar */
+.navbar {
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #0d6efd !important;
+}
+
+/* Buttons */
+.btn-rounded {
+    border-radius: 50px;
+    padding: 8px 20px;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #4dabf7);
+    border: none;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* Hero Section */
+.hero-banner {
+    padding: 80px 0;
+}
+
+.hero-banner h1 {
+    font-weight: 800;
+}
+
+.hero-banner img {
+    transition: transform 0.4s ease;
+}
+
+.hero-banner img:hover {
+    transform: scale(1.05);
+}
+
+/* Section Padding */
+.section-padding {
+    padding: 80px 0;
+}
+
+/* Collection Cards */
+.collection-card {
+    height: 300px;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+    text-decoration: none;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.collection-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+.collection-content {
+    position: relative;
+    z-index: 2;
+}
+
+.collection-card:hover {
+    transform: scale(1.03);
+    transition: 0.4s;
+}
+
+/* Product Cards */
+.product-card {
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.product-img-wrapper img {
+    transition: 0.4s;
+}
+
+.product-img-wrapper:hover img {
+    transform: scale(1.1);
+}
+
+/* Badge */
+.badge-sale {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ff3e3e;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+/* Sale Section */
+.sales-strip {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    padding: 60px 20px;
+    border-radius: 20px;
+}
+
+.text-light-50 {
+    color: rgba(255,255,255,0.7);
+}
+
+/* Footer */
+footer {
+    background: #fff;
+    margin-top: 80px;
+    padding-top: 60px;
+}
+
+footer h5, footer h6 {
+    color: #000;
+}
+
+footer ul li {
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+footer ul li:hover {
+    color: #0d6efd;
+}
+
+/* Input */
+.form-control {
+    border-radius: 50px;
+}
+
+.input-group .btn {
+    border-radius: 50px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eee;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0d6efd;
+    border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-banner {
+        text-align: center;
+    }
+
+    .hero-banner h1 {
+        font-size: 2rem;
+    }
+}
